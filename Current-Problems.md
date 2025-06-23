@@ -1,0 +1,1 @@
+If something feels "issue-worthy" then set it up at [Issues](https://github.com/skiadas/python-cs1-exercises-book) otherwise edit this page
