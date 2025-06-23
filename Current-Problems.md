@@ -1,3 +1,6 @@
 If something feels "issue-worthy" then set it up at [Issues](https://github.com/skiadas/python-cs1-exercises-book) otherwise edit this page.
 
-When discussing a problem, include the name of the assignment (e.g., HW1) and the problem number. Then briefly describe what needs to be fixed.
+  - When discussing a problem, include the name of the assignment (e.g., HW1) and the problem number. Then briefly describe what needs to be fixed.
+  - Solve the exercises in the "assignment" view. But for each exercise, also take a quick glance at the book view.
+  - DO NOT worry about the "practice" assignments. Just solve the exercises in HW1, HW2, ..., HW10 and let us know of anything that needs to be fixed or improved.
+
