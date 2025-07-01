@@ -18,15 +18,4 @@ Ashley's workflow:
 ## HW2
 
 1. HW2 Question 4: I am adding this to the Wiki because the test cases can fail even when your output looks correct at first glance. The problem asks you to round a float to a certain number of decimal places based on user input. At first, I used f"{decimal:.{precision}f}", which worked in most cases. However, when the precision is 0, Python prints whole numbers like 1 or 19 instead of 1.0 or 19.0, which causes hidden test case failures. This happens because Python automatically strips off the .0 when formatting whole numbers.
-To fix this, I added a conditional that checks if the precision is zero. If it is, I round the number and then format it with one decimal place using f"{round(decimal):.1f}" to make sure the .0 is included. For all other cases, I just format normally with f"{decimal:.{precision}f}". After making this change, I passed 100% of the tests.
-Here’s the final working code:
-
-decimal = float(input())
-precision = int(input())
-
-if precision == 0:
-    print(f"{round(decimal):.1f}")
-else:
-    print(f"{decimal:.{precision}f}")
-
-This could be improved by updating the platform’s test cases or instructions to mention the .0 requirement explicitly. Right now, the issue is not obvious unless you look closely at the hidden test outputs, so adding a note or example in the prompt would help prevent confusion.
+To fix this, I added a conditional that checks if the precision is zero. If it is, I round the number and then format it with one decimal place using f"{round(decimal):.1f}" to make sure the .0 is included. For all other cases, I just format normally with f"{decimal:.{precision}f}". After making this change, I passed 100% of the tests. This could be improved by updating the platform’s test cases or instructions to mention the .0 requirement explicitly. Right now, the issue is not obvious unless you look closely at the hidden test outputs, so adding a note or example in the prompt would help prevent confusion.
