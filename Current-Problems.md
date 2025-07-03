@@ -26,3 +26,6 @@ Here is the code that worked for me:
 ## HW3
 1. While working on HW3, I went back to Question 1 and purposely removed a few parentheses from the code to see if it would affect my overall current score for the assignment. I noticed that although my score for that specific question dropped to 0, the overall score at the top of the page did not change at all. It seems like only the score for the individual question updates, not the running total. I'm not sure if this is intended behavior or a bug, but I wanted to document it in case it affects grading accuracy or tracking progress.
 
+
+## HW4
+No issues specific to HW4!
