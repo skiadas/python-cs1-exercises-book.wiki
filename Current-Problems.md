@@ -29,3 +29,10 @@ Here is the code that worked for me:
 
 ## HW4
 No issues specific to HW4!
+
+## HW5
+1. While completing HW5 Questions 12 and 13, I noticed that the results table displayed two single quotes ('') for both the actual and expected values, even though the function passed all tests. Initially, this looked like a missing output or a broken test. I later realized this just means no output was printed. To avoid confusion, it might be helpful if the interface displayed a message like “No output expected” instead of empty quotes.
+
+![Screenshot 2025-07-08 131624](https://github.com/user-attachments/assets/7892ca19-418f-4e98-8206-a80278af65b7)
+![Screenshot 2025-07-08 131638](https://github.com/user-attachments/assets/6f1c934b-d51d-45d8-8277-64dd382c74a5)
+
