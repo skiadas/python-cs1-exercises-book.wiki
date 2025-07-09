@@ -36,3 +36,9 @@ No issues specific to HW4!
 ![Screenshot 2025-07-08 131624](https://github.com/user-attachments/assets/7892ca19-418f-4e98-8206-a80278af65b7)
 ![Screenshot 2025-07-08 131638](https://github.com/user-attachments/assets/6f1c934b-d51d-45d8-8277-64dd382c74a5)
 
+
+## HW6
+1. On HW6 Question 2, the print_reverse() function is supposed to print each item in a list in reverse order and return None. At first, I was unsure if the None return value was correct because nothing visibly showed up after running the code. It might be helpful to clarify in the instructions that the function is meant to only print the output and not return anything. This could help avoid confusion and prevent students from accidentally adding a return statement.
+
+
+2. On HW6 Question 10, once the loop finishes interleaving the two lists, I found that the rest of the longer list can be added using list slicing. Instead of looping again, you can use L1[min_length:] or L2[min_length:] to grab the remaining items. This made the code shorter and cleaner. It might be helpful to mention this in the instructions or as a tip for simplifying the second half of the function.
