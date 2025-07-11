@@ -42,3 +42,6 @@ No issues specific to HW4!
 
 
 2. On HW6 Question 10, once the loop finishes interleaving the two lists, I found that the rest of the longer list can be added using list slicing. Instead of looping again, you can use L1[min_length:] or L2[min_length:] to grab the remaining items. This made the code shorter and cleaner. It might be helpful to mention this in the instructions or as a tip for simplifying the second half of the function.
+
+## HW7 
+1. There is a big issue with Question 17 on HW7 that needs checked out first out of all the issues. I posted this under the Issues tab.
