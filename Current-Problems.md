@@ -45,3 +45,6 @@ No issues specific to HW4!
 
 ## HW7 
 1. There is a big issue with Question 17 on HW7 that needs checked out first out of all the issues. I posted this under the Issues tab.
+
+## HW8
+1. 
