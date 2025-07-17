@@ -24,7 +24,7 @@ Here is the code that worked for me:
 ![Screenshot 2025-07-01 110413](https://github.com/user-attachments/assets/6521e019-f830-42de-86e8-d77dd51a7952)
 
 ## HW3
-- [ ] While working on HW3, I went back to Question 1 and purposely removed a few parentheses from the code to see if it would affect my overall current score for the assignment. I noticed that although my score for that specific question dropped to 0, the overall score at the top of the page did not change at all. It seems like only the score for the individual question updates, not the running total. I'm not sure if this is intended behavior or a bug, but I wanted to document it in case it affects grading accuracy or tracking progress.
+- [X] While working on HW3, I went back to Question 1 and purposely removed a few parentheses from the code to see if it would affect my overall current score for the assignment. I noticed that although my score for that specific question dropped to 0, the overall score at the top of the page did not change at all. It seems like only the score for the individual question updates, not the running total. I'm not sure if this is intended behavior or a bug, but I wanted to document it in case it affects grading accuracy or tracking progress.
 
 
 ## HW4
@@ -53,4 +53,5 @@ No issues specific to HW4!
 - [X] HW9 Questions 9-13, cannot pass the problems. Check Issues for details, but something might be wrong on the backend/with the grader.
 
 ## HW10
-- [ ] HW10 Question 15 issue that was posted on main Issues page.
+
+HW10 Question 15: See issue that was posted on main Issues page.
